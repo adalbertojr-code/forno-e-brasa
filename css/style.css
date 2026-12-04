@@ -39,7 +39,6 @@ body {
 img {
   max-width: 100%;
   display: block;
-  border-radius: var(--raio);
 }
 
 a {
@@ -58,8 +57,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(23, 21, 19, 0.85);
-  backdrop-filter: blur(6px);
+  background: rgba(23, 21, 19, 0.8);
   border-bottom: 1px solid var(--borda);
 }
 
@@ -116,25 +114,16 @@ a {
   font-weight: 600;
   font-size: 0.95rem;
   cursor: pointer;
-  transition: transform 0.15s ease, opacity 0.15s ease;
 }
 
 .btn:hover {
-  transform: translateY(-1px);
-}
-
-.btn:active {
-  transform: translateY(0);
+  opacity: 0.9;
 }
 
 .btn-terracota {
   background: var(--terracota);
   color: #fff;
   padding: 0.75rem 1.5rem;
-}
-
-.btn-terracota:hover {
-  opacity: 0.9;
 }
 
 .btn-outline {
@@ -174,43 +163,56 @@ a {
   position: relative;
 }
 
-/* Hero */
+/* Hero — foto ocupa tudo, texto sobreposto */
 .hero {
   position: relative;
-  padding: 6rem 0 5rem;
+  min-height: 85vh;
   overflow: hidden;
 }
 
-.hero-inner {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
+.hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 6rem 1.5rem;
+  max-width: 42rem;
 }
 
 .hero-kicker {
   display: inline-block;
-  font-size: 0.85rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.25em;
   color: var(--cobre);
-  margin-bottom: 1rem;
   font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
 }
 
 .hero h1 {
   font-family: var(--fonte-titulo);
-  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-size: clamp(2.25rem, 6vw, 4rem);
   font-weight: 700;
   line-height: 1.05;
-  margin: 0 0 1rem;
+  margin: 0 0 1.25rem;
   color: var(--creme);
 }
 
 .hero p {
   color: #cbbcae;
   font-size: 1.05rem;
-  max-width: 34ch;
+  max-width: 40ch;
   margin: 0 0 1.75rem;
   line-height: 1.6;
 }
@@ -219,14 +221,6 @@ a {
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
-}
-
-.hero-image img {
-  width: 100%;
-  height: auto;
-  border-radius: var(--raio);
-  object-fit: cover;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
 }
 
 /* História */
@@ -260,7 +254,6 @@ a {
 
 .historia-imagem img {
   width: 100%;
-  border-radius: var(--raio);
   object-fit: cover;
 }
 
@@ -271,7 +264,6 @@ a {
 }
 
 .cardapio-header {
-  text-align: center;
   max-width: 42rem;
   margin: 0 auto 3rem;
 }
@@ -307,7 +299,6 @@ a {
   font-family: var(--fonte-texto);
   font-size: 0.9rem;
   cursor: pointer;
-  transition: all 0.15s ease;
 }
 
 .filtro:hover {
@@ -580,23 +571,16 @@ section.revelar.visivel {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   section.revelar { opacity: 1; transform: none; transition: none; }
+  * { transition: none !important; animation: none !important; }
 }
 
-/* Acesso */
 :focus-visible {
   outline: 2px solid var(--cobre);
   outline-offset: 2px;
 }
 
-/* Reduzir movimento */
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  * { transition: none !important; animation: none !important; }
-}
-
 /* Tablet */
 @media (max-width: 900px) {
-  .hero-inner,
   .historia-inner,
   .contato-inner {
     grid-template-columns: 1fr;
@@ -604,16 +588,11 @@ section.revelar.visivel {
   .grade {
     grid-template-columns: repeat(2, 1fr);
   }
-  .hero h1 { font-size: 2.75rem; }
 }
 
 /* Celular */
 @media (max-width: 600px) {
-  .hero-inner { grid-template-columns: 1fr; }
-  .hero { padding: 4.5rem 0 4rem; }
-  .hero-image { order: -1; }
-  .hero-actions { flex-direction: column; align-items: stretch; }
-  .hero-actions .btn { width: 100%; justify-content: center; }
+  .hero-content { padding: 4rem 1rem 3rem; }
   .grade { grid-template-columns: 1fr; }
   .nav-toggle { display: block; }
   .nav { position: absolute; inset: 4.5rem 0 0 0; background: var(--carvao); border-bottom: 1px solid var(--borda); transform: translateX(100%); transition: transform 0.25s ease; width: 100%; }
