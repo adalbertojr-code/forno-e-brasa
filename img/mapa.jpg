@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#30251F" />
+  <circle cx="400.0" cy="260.0" r="60" fill="none" stroke="#A64B32" stroke-width="3" />
+  <path d="M 375.0 310.0 Q 400.0 340.0 425.0 310.0"
+        fill="none" stroke="#A64B32" stroke-width="3" />
+  <text x="400.0" y="286.0" font-family="Inter, sans-serif, serif" font-size="16" fill="#F3E9DC" text-anchor="middle" font-weight="600">Localização — Forno & Brasa</text>
+</svg>

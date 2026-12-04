@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forno &amp; Brasa — Pizza e hambúrguer no forno a lenha</title>
+<meta name="description" content="Forno & Brasa. Pizzas e hambúrgueres assados no forno a lenha. Peça pelo WhatsApp ou venha nos visitar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="header-inner container">
+    <a href="#" class="logo" aria-label="Forno &amp; Brasa — página inicial">Forno &amp; Brasa</a>
+    <nav class="nav" id="nav">
+      <ul class="nav-list">
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#mais-pedidos">Mais pedidos</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20no%20Forno%20%26%20Brasa." class="btn btn-terracota" target="_blank" rel="noopener">Peça pelo WhatsApp</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-inner container">
+    <div class="hero-content">
+      <span class="hero-kicker">Forno a lenha · Sabor artesanal</span>
+      <h1>Pizza e hambúrguer com sabor de brasa</h1>
+      <p>Massas feitas na casa, ingredientes selecionados e o toque da lenha em cada mordida. Peça pelo WhatsApp ou venha nos visitar.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20no%20Forno%20%26%20Brasa." class="btn btn-terracota btn-grande" target="_blank" rel="noopener">Peça agora pelo WhatsApp</a>
+        <a href="#cardapio" class="btn btn-outline btn-grande">Conheça o cardápio</a>
+      </div>
+    </div>
+    <div class="hero-image" aria-hidden="true">
+      <img src="img/hero.jpg" alt="Forno a lenha da casa com pizza saindo do forno" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="historia" id="historia">
+  <div class="historia-inner container">
+    <div class="historia-texto">
+      <h2>Nossa história</h2>
+      <p>O Forno &amp; Brasa nasceu da vontade de trazer o sabor verdadeiro da brasa para a cidade. Cada pizza é aberta à mão, cada hambúrguer é grelhado no ponto e tudo passa pelo nosso forno a lenha — aquele calor que não se imita, só se sente.</p>
+      <p>Acreditamos que comida boa começa com ingrediente de verdade e tempo de preparo. Sem pressa, sem atalho.</p>
+    </div>
+    <div class="historia-imagem" aria-hidden="true">
+      <img src="img/historia.jpg" alt="Forno a lenha aceso na cozinha" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="cardapio" id="cardapio">
+  <div class="cardapio-inner container">
+    <div class="cardapio-header">
+      <h2>Cardápio</h2>
+      <p class="cardapio-sub">Escolha o que mais te dá água na boca.</p>
+    </div>
+
+    <div class="filtros" role="group" aria-label="Categorias do cardápio">
+      <button class="filtro ativo" data-categoria="todos" type="button">Todos</button>
+      <button class="filtro" data-categoria="pizzas" type="button">Pizzas</button>
+      <button class="filtro" data-categoria="hamburgueres" type="button">Hambúrgueres</button>
+      <button class="filtro" data-categoria="acompanhamentos" type="button">Acompanhamentos</button>
+      <button class="filtro" data-categoria="bebidas" type="button">Bebidas</button>
+    </div>
+
+    <div class="grade" id="grade-cardapio">
+      <!-- produtos injetados por js/produtos.js -->
+    </div>
+  </div>
+</section>
+
+<section class="mais-pedidos" id="mais-pedidos">
+  <div class="mais-pedidos-inner container">
+    <h2>Mais pedidos</h2>
+    <div class="grade" id="grade-destaques">
+      <!-- produtos injetados por js/produtos.js -->
+    </div>
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20no%20Forno%20%26%20Brasa." class="btn btn-terracota btn-grande" target="_blank" rel="noopener">Pedir pelos mais pedidos</a>
+  </div>
+</section>
+
+<section class="depoimentos" id="depoimentos">
+  <div class="depoimentos-inner container">
+    <h2>O que estão dizendo</h2>
+    <p class="aviso-demo" style="font-size:0.9rem;color:#8a7a6e;margin-bottom:1.5rem;">Exemplos fictícios, usados apenas para demonstração do protótipo.</p>
+    <div class="grade" id="grade-depoimentos">
+      <!-- depoimentos injetados por js/produtos.js -->
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="contato-inner container">
+    <div class="contato-coluna contato-info">
+      <h2>Peça ou nos visite</h2>
+      <div class="contato-bloco">
+        <h3>Delivery e retirada</h3>
+        <p>Faça seu pedido pelo WhatsApp e retire aqui ou receba em casa.</p>
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20para%20entrega%20ou%20retirada%20no%20Forno%20%26%20Brasa." class="btn btn-terracota btn-bloco" target="_blank" rel="noopener">Abrir WhatsApp — pedido</a>
+      </div>
+      <div class="contato-bloco">
+        <h3>Endereço</h3>
+        <p>Rua das Flores, 128 · Centro · São Paulo — SP</p>
+      </div>
+      <div class="contato-bloco">
+        <h3>Horário de funcionamento</h3>
+        <p>Terça a domingo, das 18h às 23h. Segunda fechado.</p>
+      </div>
+    </div>
+    <div class="contato-coluna contato-localizacao">
+      <h3>Localização</h3>
+      <div class="mapa-placeholder" id="mapa" role="region" aria-label="Localização do Forno &amp; Brasa">
+        <img src="img/mapa.jpg" alt="Mapa da localização do restaurante" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner container">
+    <div class="footer-marca">Forno &amp; Brasa</div>
+    <p class="footer-copy">Protótipo desenvolvido para demonstração. Imagens e depoimentos são fictícios.</p>
+  </div>
+</footer>
+
+<script src="js/produtos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

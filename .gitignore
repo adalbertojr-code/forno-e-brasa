@@ -1,0 +1,20 @@
+# Dependências e build
+node_modules/
+dist/
+build/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ambiente
+.env
+.env.local
+.env.*.local
