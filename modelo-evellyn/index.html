@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Forno & Brasa | Pizzaria e Hamburgueria Artesanal</title>
+    <meta name="description"
+        content="Forno & Brasa: pizzas artesanais em forno a lenha, hambúrgueres na brasa, combos e sobremesas. Peça online pelo WhatsApp.">
+    <meta property="og:title" content="Forno & Brasa | Pizzaria e Hamburgueria Artesanal">
+    <meta property="og:description" content="O sabor que transforma qualquer momento! Peça pelo WhatsApp.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Forno & Brasa | Pizzaria e Hamburgueria Artesanal">
+    <meta name="twitter:description" content="O sabor que transforma qualquer momento! Peça pelo WhatsApp.">
+    <meta name="theme-color" content="#0b0907">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@1,700&family=Manrope:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="preload" as="image" href="img/hero.jpg">
+    <link rel="stylesheet" href="./styles.css">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Forno & Brasa","servesCuisine":["Pizza","Hambúrguer"],"priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"Rua das Oliveiras, 216","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"18:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday","Sunday"],"opens":"18:00","closes":"00:00"}]}</script>
+</head>
+
+<body>
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="pre-logo">F<span>&</span>B</div>
+        <div class="pre-bar"><i></i></div>
+    </div>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <a class="skip" href="#cardapio">Pular para o cardápio</a>
+
+    <header class="header" id="header">
+        <a href="#inicio" class="logo" aria-label="Forno & Brasa, início"><span
+                class="logo-mark">F&amp;B</span><span>Forno <em>&amp;</em> Brasa</span></a>
+        <nav class="nav" id="nav" aria-label="Principal">
+            <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a
+                href="#promocoes">Promoções</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a>
+        </nav>
+        <div class="header-actions">
+            <button class="cart-btn magnetic" id="openCart" aria-label="Abrir carrinho"><svg class="icon"
+                    viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="9" cy="20" r="1.6" />
+                    <circle cx="18" cy="20" r="1.6" />
+                    <path d="M2.5 3.5h3l2.4 11.4a1.6 1.6 0 0 0 1.6 1.2h8.2a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6.2" />
+                </svg><span class="cart-count" id="cartCount">0</span></button>
+            <button class="burger-menu" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="nav"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-bg" data-parallax="0.3"><img src="./img/hero.jpg"
+                    alt="Pizza artesanal de pepperoni saindo do forno a lenha" fetchpriority="high" width="1400"
+                    height="788" decoding="async"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow anim" style="--d:.1s">Forno a lenha • Brasa • Desde 2009</p>
+                <h1 class="anim" style="--d:.25s">O sabor que <span class="grad">transforma</span> qualquer momento!
+                </h1>
+                <p class="lead anim" style="--d:.4s">Massa de fermentação natural, ingredientes selecionados e o fogo
+                    como assinatura. Do forno direto para a sua mesa.</p>
+                <div class="hero-btns anim" style="--d:.55s">
+                    <a href="#promocoes" class="btn btn-primary magnetic">Peça agora</a>
+                    <a href="#cardapio" class="btn btn-ghost magnetic">Ver cardápio</a>
+                </div>
+                <ul class="hero-stats anim" style="--d:.7s">
+                    <li><b>48h</b>de fermentação</li>
+                    <li><b>35min</b>entrega média</li>
+                    <li><b>20</b>itens no cardápio</li>
+                </ul>
+            </div>
+            <a href="#sobre" class="scroll-hint" aria-label="Rolar para a seção Sobre"><span></span></a>
+        </section>
+
+        <section class="section about" id="sobre">
+            <div class="container about-grid">
+                <div class="about-img reveal"><img src="./img/preparo.jpg"
+                        alt="Pizzaiolo abrindo a massa com farinha no ar" loading="lazy" decoding="async" width="1120"
+                        height="1400">
+                    <div class="badge-glass">17 anos<br><small>de forno a lenha</small></div>
+                </div>
+                <div class="about-text reveal">
+                    <p class="eyebrow">Nossa história</p>
+                    <h2>Começou com um forno <span class="grad">na garagem</span></h2>
+                    <p>A Forno & Brasa existe desde 2009. Começou com um forno a lenha montado na garagem de casa e uma
+                        receita de massa que veio da Itália.</p>
+                    <p>Hoje somos pizzaria e hamburgueria no mesmo balcão: a massa descansa 48 horas, o blend é moído
+                        todo dia e nenhum molho chega pronto de fora.</p>
+                    <div class="features">
+                        <div class="feat glass"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"
+                                focusable="false">
+                                <path
+                                    d="M12 3c0 3 2.5 4.5 2.5 7.5a2.5 2.5 0 0 1-2.5 2.5c0-2-1-3-2-3.5 0 2-1.5 3-1.5 5A5.5 5.5 0 0 0 12 20a5.5 5.5 0 0 0 5.5-5.5C17.5 9 12 7 12 3z" />
+                            </svg><b>Forno a lenha</b><small>485°C na pedra</small></div>
+                        <div class="feat glass"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"
+                                focusable="false">
+                                <path d="M12 21V8" />
+                                <path d="M12 12c0-2.4 1.6-4.2 4-4.8 0 2.4-1.4 4.2-4 4.8z" />
+                                <path d="M12 12c0-2.4-1.6-4.2-4-4.8 0 2.4 1.4 4.2 4 4.8z" />
+                                <path d="M12 17c0-2.4 1.6-4.2 4-4.8 0 2.4-1.4 4.2-4 4.8z" />
+                                <path d="M12 17c0-2.4-1.6-4.2-4-4.8 0 2.4 1.4 4.2 4 4.8z" />
+                            </svg><b>Massa 48h</b><small>Fermentação natural</small></div>
+                        <div class="feat glass"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"
+                                focusable="false">
+                                <path d="M4 10a8 8 0 0 1 16 0z" />
+                                <path d="M3.5 13.5h17" />
+                                <path d="M5 17.5h14" />
+                            </svg><b>Blend da casa</b><small>Moído todo dia</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section menu" id="cardapio">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Cardápio digital</p>
+                    <h2>Tudo que sai <span class="grad">do nosso forno</span></h2>
+                </div>
+                <div class="menu-tools reveal">
+                    <label class="search glass"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"
+                            focusable="false">
+                            <circle cx="11" cy="11" r="7" />
+                            <path d="M20.5 20.5 16.7 16.7" />
+                        </svg><input type="search" id="search" placeholder="Buscar pizza, burger, bebida..."
+                            aria-label="Buscar no cardápio"></label>
+                    <div class="filters" id="filters" role="tablist" aria-label="Categorias"></div>
+                </div>
+                <p class="prod-count" id="prodCount" role="status"></p>
+                <div class="products" id="products"></div>
+                <p class="empty" id="empty" hidden>Nenhum item encontrado. Tente outra busca.</p>
+            </div>
+        </section>
+
+        <section class="section promos" id="promocoes">
+            <div class="parallax-strip" data-parallax="0.15" aria-hidden="true"></div>
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Promoções</p>
+                    <h2>As ofertas <span class="grad">da semana</span></h2>
+                    <p class="sub">Use o cupom <b>BRASA10</b> e ganhe 10% off no carrinho.</p>
+                </div>
+                <div class="promo-grid" id="promoGrid"></div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="depoimentos">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Depoimentos</p>
+                    <h2>O que quem já pediu <span class="grad">comenta</span></h2>
+                </div>
+                <div class="carousel reveal" aria-roledescription="carrossel" aria-label="Depoimentos">
+                    <div class="track" id="track"></div>
+                    <div class="car-controls">
+                        <button class="car-btn magnetic" id="prev" aria-label="Depoimento anterior"><svg class="icon"
+                                viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M15 5l-7 7 7 7" />
+                            </svg></button>
+                        <div class="dots" id="dots"></div>
+                        <button class="car-btn magnetic" id="next" aria-label="Próximo depoimento"><svg class="icon"
+                                viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M9 5l7 7-7 7" />
+                            </svg></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner reveal">
+                <h2>Bateu a fome? <span class="grad">A gente resolve.</span></h2><button
+                    class="btn btn-primary magnetic" data-open-cart>Finalizar meu pedido</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contato">
+        <div class="container footer-grid">
+            <div><a href="#inicio" class="logo"><span class="logo-mark">F&amp;B</span><span>Forno <em>&amp;</em>
+                        Brasa</span></a>
+                <p class="muted">Pizzas no forno a lenha e hambúrgueres na brasa, do jeito que a gente gosta de comer.
+                </p>
+            </div>
+            <div>
+                <h3>Endereço</h3>
+                <p class="muted">Rua das Oliveiras, 216 – Centro<br>São Paulo – SP</p><a class="link" target="_blank"
+                    rel="noopener"
+                    href="https://www.google.com/maps/search/?api=1&query=Rua+das+Oliveiras+216+Sao+Paulo">Ver no
+                    mapa</a>
+            </div>
+            <div>
+                <h3>Horários</h3>
+                <p class="muted">Ter a Qui: 18h – 23h<br>Sex a Dom: 18h – 00h<br>Seg: fechado</p>
+            </div>
+            <div>
+                <h3>Contato</h3><a class="link" id="waLink" target="_blank" rel="noopener" href="#">WhatsApp</a><br><a
+                    class="link" target="_blank" rel="noopener"
+                    href="https://www.instagram.com/explore/tags/fornoebrasa/">Instagram</a>
+                <nav class="foot-nav" aria-label="Rodapé"><a href="#sobre">Sobre</a><a href="#cardapio">Cardápio</a><a
+                        href="#promocoes">Promoções</a></nav>
+            </div>
+        </div>
+        <p class="copy">© <span id="year"></span> Forno & Brasa. Todos os direitos reservados.</p>
+    </footer>
+
+    <div class="backdrop" id="backdrop" hidden></div>
+    <aside class="cart" id="cart" aria-label="Carrinho" aria-hidden="true">
+        <div class="cart-head">
+            <h2>Seu pedido</h2><button class="close" id="closeCart" aria-label="Fechar carrinho"><svg class="icon"
+                    viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                </svg></button>
+        </div>
+        <ul class="cart-items" id="cartItems"></ul>
+        <p class="cart-empty" id="cartEmpty">Seu carrinho está vazio. Escolha uma pizza no cardápio para começar.</p>
+        <div class="cart-foot">
+            <p class="ship" id="ship" role="status" hidden><span class="ship-bar"><i id="shipFill"></i></span><small
+                    id="shipText"></small></p>
+            <form class="coupon" id="couponForm"><input id="couponInput" placeholder="Cupom de desconto"
+                    aria-label="Cupom de desconto"><button class="btn-sm" type="submit">Aplicar</button></form>
+            <p class="coupon-msg" id="couponMsg" role="status"></p>
+            <dl class="summary">
+                <div>
+                    <dt>Subtotal</dt>
+                    <dd id="subtotal">R$ 0,00</dd>
+                </div>
+                <div>
+                    <dt>Desconto</dt>
+                    <dd id="discount">– R$ 0,00</dd>
+                </div>
+                <div>
+                    <dt>Entrega</dt>
+                    <dd id="delivery">R$ 0,00</dd>
+                </div>
+                <div class="total">
+                    <dt>Total</dt>
+                    <dd id="total">R$ 0,00</dd>
+                </div>
+            </dl>
+            <form id="checkoutForm" class="checkout">
+                <input id="cName" required placeholder="Seu nome" aria-label="Seu nome" autocomplete="name">
+                <input id="cAddress" required placeholder="Endereço de entrega" aria-label="Endereço de entrega"
+                    autocomplete="street-address">
+                <select id="cPay" aria-label="Forma de pagamento">
+                    <option>Pix</option>
+                    <option>Cartão na entrega</option>
+                    <option>Dinheiro</option>
+                </select>
+                <button class="btn btn-primary btn-block" type="submit" id="checkoutBtn">Enviar pedido pelo
+                    WhatsApp</button>
+            </form>
+        </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <noscript>
+        <style>
+            .preloader {
+                display: none !important
+            }
+        </style>
+        <p class="noscript">Ative o JavaScript para ver o cardápio e montar seu pedido. Prefere falar direto com a
+            gente? <a class="link" href="https://wa.me/5511999999999">Chame no WhatsApp</a>.</p>
+    </noscript>
+    <script src="./scripts-data.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
