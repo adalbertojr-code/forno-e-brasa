@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forno & Brasa — Pizza e hambúrguer no forno a lenha</title>
+  <meta name="description" content="Forno & Brasa. Pizzas e hambúrgueres assados no forno a lenha. Peça pelo WhatsApp ou venha nos visitar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700,1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=100007">
+  <link rel="stylesheet" href="css/carrinho.css?v=100004">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="header-inner container">
+    <a href="#" class="logo" aria-label="Forno & Brasa — página inicial">Forno &amp; Brasa</a>
+    <nav class="nav" id="nav">
+      <ul class="nav-list">
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#mais-pedidos">Mais pedidos</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="https://wa.me/5535988642499?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20no%20Forno%20%26%20Brasa." class="btn header-pedido" target="_blank" rel="noopener noreferrer">Peça pelo WhatsApp <span aria-hidden="true">↗</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+    <button class="carrinho-btn" data-acao="abrir-carrinho" aria-label="Abrir carrinho">🛒 Carrinho <span id="carrinho-badge" hidden>0</span></button>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-background">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="img/hero-video.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo.
+    </video>
+  </div>
+  <div class="hero-content container">
+    <p class="hero-kicker">Forno &amp; Brasa</p>
+    <h1>A gente abre a massa na mão e deixa o forno a lenha fazer o resto.</h1>
+    <p>Pizzas, hambúrgueres, acompanhamentos e bebidas feitos para matar a fome de verdade.</p>
+    <div class="hero-actions">
+      <a href="#cardapio" class="btn btn-grande btn-hero-cardapio">Ver cardápio <span aria-hidden="true">↓</span></a>
+      <a href="https://wa.me/5535988642499?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20no%20Forno%20%26%20Brasa." class="btn btn-grande btn-hero-whatsapp" target="_blank" rel="noopener noreferrer">Peça pelo WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="comecamos" id="comecamos">
+  <div class="comecamos-inner">
+    <div class="comecamos-texto">
+      <h2>Como começamos</h2>
+      <p>Tudo começou com uma ideia simples: fazer comida de verdade, sem atalhos e sem pressa. Começamos acendendo o forno a lenha cedo para as pizzas de massa aberta na mão e esquentando a chapa para preparar lanches caprichados, do jeito clássico.</p>
+      <p>O tempo passou, a casa encheu, mas o cuidado continua o mesmo. Seja na brasa do forno ou no calor da chapa, aqui tudo é feito na hora e com ingredientes selecionados para quem gosta de comer bem e aproveitar o momento.</p>
+    </div>
+    <div class="comecamos-imagem" aria-hidden="true">
+      <img src="img/historia.webp" alt="Forno a lenha aceso na cozinha" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="cardapio" id="cardapio">
+  <div class="cardapio-inner container">
+    <div class="cardapio-header">
+      <h2>Onde a Fome encontra o Sabor</h2>
+      <p class="cardapio-sub">Pizzas, hambúrgueres, acompanhamentos e bebidas feitos para matar a fome de verdade.</p>
+    </div>
+    <div class="filtros">
+      <button class="filtro ativo" data-categoria="todos">Todos</button>
+      <button class="filtro" data-categoria="hamburgueres">Hambúrgueres</button>
+      <button class="filtro" data-categoria="pizzas">Pizzas</button>
+      <button class="filtro" data-categoria="acompanhamentos">Acompanhamentos</button>
+      <button class="filtro" data-categoria="bebidas">Bebidas</button>
+    </div>
+    <div class="grade" id="grade-cardapio"></div>
+  </div>
+</section>
+
+<section class="mais-pedidos" id="mais-pedidos">
+  <div class="mais-pedidos-inner container">
+    <h2>Mais pedidos</h2>
+    <div class="grade" id="grade-destaques"></div>
+  </div>
+</section>
+
+<section class="depoimentos" id="depoimentos">
+  <div class="depoimentos-inner container">
+    <h2>Comentários desse mês</h2>
+    <div class="depoimentos-carrossel">
+      <button type="button" class="depoimentos-seta" data-depoimentos-voltar aria-label="Ver comentários anteriores">‹</button>
+      <div class="depoimentos-viewport">
+        <div class="grade" id="grade-depoimentos" tabindex="0" aria-label="Comentários de demonstração"></div>
+      </div>
+      <button type="button" class="depoimentos-seta" data-depoimentos-avancar aria-label="Ver próximos comentários">›</button>
+    </div>
+    <div class="depoimentos-rodape">
+      <span>Arraste para o lado para ler mais</span>
+      <span id="depoimentos-posicao" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="contato-inner container">
+    <div class="contato-coluna contato-visita">
+      <h2>Venha nos visitar</h2>
+      <p class="contato-frase">Estamos de portas abertas esperando você. Venha sentir o cheiro do forno a lenha, provar a massa aberta na mão e aproveitar o melhor de Bombinhas.</p>
+      <div class="contato-bloco">
+        <h3>Endereço</h3>
+        <p>Av. Falcão, 964 — Bombas, Bombinhas — SC, 88215-000</p>
+      </div>
+      <div class="contato-bloco">
+        <h3>Horário de funcionamento</h3>
+        <p>Terça a domingo, das 18h às 23h. Segunda fechado.</p>
+      </div>
+      <div class="contato-bloco">
+        <h3>WhatsApp</h3>
+        <p class="contato-numero">+55 (35) 98864-2499</p>
+        <a href="https://wa.me/5535988642499?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20no%20Forno%20%26%20Brasa." class="btn btn-terracota contato-whatsapp" target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="contato-coluna contato-localizacao">
+      <h3>Localização</h3>
+      <div class="mapa-placeholder" id="mapa" role="region" aria-label="Localização do Forno &amp; Brasa">
+        <iframe
+          title="Mapa — Forno & Brasa"
+          src="https://maps.google.com/maps?q=Av+Falc%C3%A3o+964+Bombas+Bombinhas+SC+88215-000&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          class="mapa-iframe"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner container">
+    <a href="#hero" class="footer-marca">Forno &amp; Brasa</a>
+    <nav class="footer-nav" aria-label="Links do rodapé">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#depoimentos">Comentários</a>
+      <a href="#contato">Contato</a>
+      <a href="https://wa.me/5535988642499?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido%20no%20Forno%20%26%20Brasa." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+    </nav>
+    <p class="footer-copy">© 2026 Forno &amp; Brasa. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- Modal de escolha do item -->
+<div id="escolha-modal" class="escolha-modal" role="dialog" aria-modal="true" aria-labelledby="escolha-titulo">
+  <div class="escolha-card">
+    <div class="escolha-corpo" id="escolha-corpo"></div>
+  </div>
+</div>
+
+<!-- Modal do carrinho -->
+<div id="carrinho-modal" class="carrinho-modal" role="dialog" aria-modal="true" aria-labelledby="carrinho-titulo">
+  <div class="carrinho-card">
+    <div class="carrinho-topo">
+      <div>
+        <p class="carrinho-legenda">FORNO &amp; BRASA · PEDIDO</p>
+        <h3 id="carrinho-titulo">Seu carrinho</h3>
+      </div>
+      <button type="button" class="carrinho-fechar" data-acao="fechar-carrinho" aria-label="Fechar carrinho">×</button>
+    </div>
+    <div id="carrinho-lista"></div>
+    <div id="carrinho-total" class="carrinho-total"><span>Total do pedido</span><strong id="carrinho-valor-total">R$ 0,00</strong></div>
+    <form id="carrinho-form">
+      <p class="aviso-dados-pedido">Ao continuar, os dados preenchidos e o pedido serão incluídos na mensagem aberta no WhatsApp.</p>
+      <div class="carrinho-campo-grupo">
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" maxlength="100" autocomplete="name" placeholder="Como podemos chamar você?" required>
+      </div>
+      <div class="carrinho-campo-grupo">
+        <label for="endereco">Endereço de entrega</label>
+        <input type="text" id="endereco" maxlength="200" autocomplete="street-address" placeholder="Rua, número e complemento" required>
+      </div>
+      <div class="carrinho-campo-grupo">
+        <label for="pagamento">Forma de pagamento</label>
+        <select id="pagamento" required>
+          <option value="">Escolha como vai pagar</option>
+          <option value="pix">Pix</option>
+          <option value="dinheiro">Dinheiro</option>
+          <option value="cartao-credito">Cartão de crédito</option>
+          <option value="cartao-debito">Cartão de débito</option>
+        </select>
+      </div>
+      <div class="carrinho-campo-grupo">
+        <label for="observacao">Observação <span>(opcional)</span></label>
+        <textarea id="observacao" maxlength="500" placeholder="Algum detalhe para preparar seu pedido?"></textarea>
+      </div>
+      <button type="submit" class="btn btn-terracota btn-bloco">Enviar pedido pelo WhatsApp <span aria-hidden="true">↗</span></button>
+    </form>
+    <button type="button" class="carrinho-continuar" data-acao="fechar-carrinho">Continuar escolhendo</button>
+  </div>
+</div>
+
+<script src="js/produtos.js?v=100005"></script>
+<script src="js/app.js?v=100002"></script>
+</body>
+</html>
