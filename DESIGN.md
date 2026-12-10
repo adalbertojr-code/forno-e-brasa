@@ -1,24 +1,27 @@
-# Forno & Brasa — direção visual (plano de design)
+# Direção visual — Forno & Brasa
 
-## Assunto
-Restaurante artesanal de forno a lenha: pizzas e hambúrgueres. Público: moradores locais e clientes de delivery. Job principal: apresentar o cardápio bonito e gerar pedidos pelo WhatsApp.
+## Objetivo
 
-## Tokens
-- Preto carvão `#171513` — fundo principal
-- Marrom café `#30251F` — cards/superfícies
-- Terracota `#A64B32` — botões e destaques
-- Cobre `#D18B50` — ícones e detalhes
-- Creme `#F3E9DC` — textos e fundos claros
+Apresentar o cardápio de uma casa artesanal e facilitar pedidos pelo WhatsApp.
 
-## Tipografia
-- Exibição: fonte serif com personalidade (Playfair Display) — títulos e hero
-- Corpo: sans-serif humana (Inter) — cardápio, textos, navegação
+## Identidade
 
-## Layout
-Cabeçalho fixo baixo com logo à esquerda e links à direita (esquerda alinhada). Hero com foto grande da casa e CTAs à esquerda. Seções em largura fixa máxima (88rem), centralizadas. Cardápio em grade de 3 colunas (desktop) e 1 coluna (celular). Mapa com embed do Google Maps.
+- Carvão `#171513`: fundo principal.
+- Café `#30251F`: superfícies e áreas de conteúdo.
+- Terracota `#A64B32`: ações e destaques.
+- Cobre `#D18B50`: detalhes e valores.
+- Creme `#F3E9DC`: títulos e áreas claras.
+- Playfair Display para títulos; Inter para leitura e navegação.
 
-## Princípios
-- Uma imagem memorável (hero grande da casa/forno); o resto quieto.
-- Sem ALL-CAPS, sem eyebrow labels, sem setas em botão.
-- Cores da paleta exata do brief.
-- Animação só na entrada da página (fade + slide), uma única vez.
+## Composição
+
+- Cabeçalho escuro com navegação, botão de pedido e carrinho.
+- Hero com vídeo de fundo, texto alinhado à esquerda e dois botões com hierarquia distinta.
+- História em duas colunas, com texto e fotografia em largura integral.
+- Cardápio em cartões responsivos com opções detalhadas no modal.
+- Comentários em carrossel controlado pela pessoa, sem avanço automático.
+- Contato com endereço, horário, WhatsApp e mapa.
+
+## Movimento e acessibilidade
+
+Usar transições curtas e respeitar a preferência do sistema por movimento reduzido. Manter foco visível, nomes acessíveis nos controles e conteúdo legível no celular.

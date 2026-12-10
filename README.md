@@ -1,42 +1,26 @@
 # Forno & Brasa
 
-Pizzas e hambúrgueres assados no forno a lenha. Site institucional com cardápio, depoimentos e pedido pelo WhatsApp.
+Site demonstrativo de uma pizzaria e hamburgueria artesanal. O projeto é estático: o cardápio e as escolhas ficam no navegador, e a finalização abre uma mensagem pré-preenchida no WhatsApp.
 
-## Estrutura
+## Abrir localmente
 
-```
-forno-ebrasa/
-├── index.html        # Página principal (7 seções)
-├── css/
-│   └── style.css     # Estilos (paleta carvão, café, terracota, cobre, creme)
-├── js/
-│   ├── produtos.js   # Dados do cardápio, depoimentos e filtro
-│   └── app.js        # Menu mobile e revelação das seções
-└── img/              # Imagens do site
-```
+Abra `index.html` no navegador. Se preferir usar um servidor local, execute `python -m http.server 8077` na pasta do projeto e acesse `http://localhost:8077`.
 
-## Como rodar localmente
+## Organização
 
-Abra o `index.html` diretamente no navegador, ou use um servidor local:
+- `index.html`: seções, formulários e estrutura da página.
+- `css/style.css`: visual principal e responsividade.
+- `css/carrinho.css`: estilos do carrinho.
+- `js/produtos.js`: produtos, opções, carrinho e filtros.
+- `js/app.js`: menu, animações e envio do pedido para o WhatsApp.
+- `img/`: fotos e vídeo usados na página.
 
-```bash
-python -m http.server 8077
-```
+Não há processo de build nem dependências npm neste protótipo.
 
-Depois acesse `http://localhost:8077`.
+## Atualizar o cardápio
 
-## Como editar
+Edite os produtos e preços em `js/produtos.js`. As fotos precisam ficar em `img/` e o caminho usado no produto deve corresponder exatamente ao nome do arquivo.
 
-- **Cardápio**: acesse `js/produtos.js` e altere o array `PRODUTOS` (nome, descrição, ingredientes, preço e imagem).
-- **WhatsApp**: substitua o número `5511999999999` pelos links de `wa.me` em `index.html` e `js/produtos.js`.
-- **Imagens**: coloque as fotos reais na pasta `img/` mantendo os mesmos nomes de arquivo.
+## Demonstração
 
-## Regras da missão (dupla)
-
-Este repositório deve ser usado em dupla, seguindo:
-
-1. Um cria o repositório e convida o outro como colaborador.
-2. Cada um cria sua própria branch (ex: `seunome-hero`, `parceiro-cardapio`).
-3. Nunca commite direto no `main`. Use Pull Requests para revisar antes de juntar.
-4. Commit com nome claro: "adicionei seção de serviços", "corrigi cardápio", etc.
-5. Nada de enviar código por WhatsApp ou print — tudo pelo GitHub.
+Os comentários exibidos na página são conteúdo de demonstração, não avaliações verificadas. Mudanças troco por avaliações autorizadas antes de apresentar o site como negócio real.

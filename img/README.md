@@ -1,14 +1,12 @@
-# Imagens
+# Imagens do site
 
-Coloque aqui as imagens do site:
+Os nomes abaixo são os arquivos usados atualmente pelo cardápio e pelas seções da página:
 
-- `hero.jpg` — fotografia principal da casa (forno a lenha, hambúrguer ou pizza)
-- `historia.jpg` — foto da equipe / forno a lenha
-- `pizza-*.jpg` — fotos das pizzas do cardápio
-- `burger-*.jpg` — fotos dos hambúrgueres
-- `acompanhamento-*.jpg` — fotos de acompanhamentos
-- `bebida-*.jpg` — fotos das bebidas
-- `depoimento-*.jpg` — fotos dos clientes fictícios (demonstração)
-- `mapa.jpg` — fallback do mapa se o embed não carregar
+- `hero-video.mp4` — vídeo de fundo do hero.
+- `historia.webp` — fotografia da seção “Como começamos”.
+- `crispy-chicken-cheese.webp`, `pesto-mozzarella-burger.webp`, `bbq-onion-rings.webp`, `double-bacon-melt.webp`, `classic-cheddar.webp` e `double-cheddar-overload-edicao-especial.webp` — hambúrgueres.
+- `pepperoni.webp`, `margherita.webp`, `quatro-queijos.webp`, `pampa-nobre.webp`, `funghi-presunto.webp`, `rucula-tomate-seco-parmesao-especial.webp` e `morango-chocolate.webp` — pizzas.
+- `batatas-rusticas.webp` e `onion-rings.webp` — acompanhamentos.
+- `refri.webp` e `sucos.webp` — bebidas.
 
-As imagens usadas nos depoimentos são fictícias e servem apenas como demonstração de protótipo.
+Os comentários da página são fictícios e servem somente como conteúdo demonstrativo. Antes de usar o site como página de um estabelecimento, vou substituir por avaliações reais e autorizadas.
