@@ -15,6 +15,6 @@ Thumbs.db
 *.sublime-workspace
 
 # Ambiente
-.env
-.env.local
-.env.*.local
+.env*
+!.env.example
+!.env.sample

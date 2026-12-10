@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
-  <rect width="100%" height="100%" fill="#30251F" />
-  <circle cx="600.0" cy="310.0" r="60" fill="none" stroke="#A64B32" stroke-width="3" />
-  <path d="M 575.0 360.0 Q 600.0 390.0 625.0 360.0"
-        fill="none" stroke="#A64B32" stroke-width="3" />
-  <text x="600.0" y="336.0" font-family="Inter, sans-serif, serif" font-size="16" fill="#F3E9DC" text-anchor="middle" font-weight="600">Forno & Brasa — forno a lenha</text>
-</svg>
