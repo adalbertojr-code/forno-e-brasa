@@ -19,7 +19,7 @@ Não há processo de build nem dependências npm neste protótipo.
 
 ## Atualizar o cardápio
 
-Edite os produtos e preços em `js/produtos.js`. As fotos precisam ficar em `img/` e o caminho usado no produto deve corresponder exatamente ao nome do arquivo.
+Só editar os produtos e preços em `js/produtos.js`. As fotos precisam ficar em `img/` e o caminho usado no produto deve corresponder exatamente ao nome do arquivo.
 
 ## Demonstração
 
