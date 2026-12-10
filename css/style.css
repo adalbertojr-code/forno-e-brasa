@@ -146,7 +146,7 @@ a { color: inherit; text-decoration: none; }
   z-index: 2;
 }
 .hero-background { position: absolute; inset: 0; z-index: 0; }
-.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; opacity: 0.35; transform: rotateY(180deg); }
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; opacity: 0.35; transform: rotateY(180deg); }
 
 /* Em telas a partir de 961px (desktop): vídeo invertido */
 @media (min-width: 961px) {
