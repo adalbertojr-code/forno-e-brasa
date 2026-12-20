@@ -24,3 +24,6 @@ Só editar os produtos e preços em `js/produtos.js`. As fotos precisam ficar em
 ## Demonstração
 
 Os comentários exibidos na página são conteúdo de demonstração, não avaliações verificadas. Mudanças troco por avaliações autorizadas antes de apresentar o site como negócio real.
+
+**Demo:** [https://adalbertojr-code.github.io/forno-e-brasa/](https://adalbertojr-code.github.io/forno-e-brasa/)
+
