@@ -35,6 +35,7 @@ Abra o `index.html` no navegador. Se preferir usar um servidor local, execute `p
 - `js/produtos.js`: produtos, opções, carrinho e filtros.
 - `js/app.js`: menu, animações e envio do pedido para o WhatsApp.
 - `img/`: fotos e vídeo usados na página.
+- `arquivo-modelos/`: modelos anteriores do site, guardados como arquivo e fora da versão publicada.
 
 ## Atualizar o cardápio
 
