@@ -1,5 +1,7 @@
 # Forno e Brasa
 
+![Tela inicial do site Forno e Brasa](https://s0.wp.com/mshots/v1/https%3A%2F%2Fadalbertojr-code.github.io%2Fforno-e-brasa%2F?w=1200)
+
 Site demonstrativo de uma pizzaria e hamburgueria artesanal. O projeto é estático: o cardápio e as escolhas ficam no navegador, e a finalização abre uma mensagem pré-preenchida no WhatsApp.
 
 **Demo ao vivo:** https://adalbertojr-code.github.io/forno-e-brasa/
